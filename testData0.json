@@ -1,0 +1,35 @@
+[
+  {
+    "FirstName": "First1",
+    "LastName": "Last1",
+    "EmailAddress": "test1@tsst.com",
+    "Age": "25",
+    "Salary": "76555",
+    "Depart": "Eng"
+  },
+  {
+    "FirstName": "First2",
+    "LastName": "Last2",
+    "EmailAddress": "test2@tsst.com",
+    "Age": "29",
+    "Salary": "87900",
+    "Depart": "Science"
+  },
+  {
+    "FirstName": "First3",
+    "LastName": "Last3",
+    "EmailAddress": "test3@tsst.com",
+    "Age": "35",
+    "Salary": "32693",
+    "Depart": "Mal"
+  },
+
+  {
+    "FirstName": "First4",
+    "LastName": "Last4",
+    "EmailAddress": "test4@tsst.com",
+    "Age": "45",
+    "Salary": "98890",
+    "Depart": "Hindi"
+  }
+]

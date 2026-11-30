@@ -1,0 +1,13 @@
+Application launched successfully
+Login successful
+Home page displayed successfully
+Total products: 6
+Sauce Labs Backpack added to cart
+Navigated to shopping cart
+Product verified successfully
+Checkout page opened
+Shipping details entered successfully
+Navigated to order overview page
+Item total verified successfully
+Order placed successfully
+Purchase completed successfully

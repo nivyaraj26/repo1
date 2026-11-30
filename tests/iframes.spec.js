@@ -1,0 +1,10 @@
+const {test, expect} = require('@playwright/test')
+test('iFrames', async({page}) => {
+    await page.goto("https://ui.vision/demo/webtest/frames/")
+    const allFrames=page.frames()
+    console.log("No of frames : ",allFrames.length)
+    const fr1=await page.frameLocator("frame[src='frame_1.html']")
+    await fr1.locator('[name="mytext1"]').fill("Hello World")
+    const fr2=await page.frameLocator("frame[src='frame_2.html']")
+    await fr2.locator('[name="mytext2"]').fill("Heyy")
+})
